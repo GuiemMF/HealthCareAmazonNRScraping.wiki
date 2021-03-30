@@ -1,10 +1,9 @@
-**Autors:** Antoni Vanrell Valls,
-        Guillem Mir Fuster.
+**Autors:** Antoni Vanrell Valls i Guillem Mir Fuster.
 
-Descripció dels fitxers:
+**Descripció dels fitxers:**
 
-Un document PDF amb les respostes a les preguntes.
+* Un document PDF amb les respostes a les preguntes.
 
-El codi Python generat per obtenir les dades.
+* El codi Python generat per obtenir les dades.
 
-El DOI a les dades: (falta posar link Zenodo)
+* El DOI a les dades: (falta posar link Zenodo)
