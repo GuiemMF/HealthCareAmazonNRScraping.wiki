@@ -1,1 +1,4 @@
-Welcome to the TipologiaDadesWebScraping wiki!
+**Autors:** Antoni Vanrell Valls,
+        Guillem Mir Fuster.
+
+Descripció dels fitxers:
