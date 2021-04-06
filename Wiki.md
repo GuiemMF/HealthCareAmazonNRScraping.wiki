@@ -6,4 +6,4 @@
 
 * El codi Python generat per obtenir les dades.
 
-* El DOI a les dades: (falta posar link Zenodo)
+* El DOI a les dades: https://doi.org/10.5281/zenodo.4646807
